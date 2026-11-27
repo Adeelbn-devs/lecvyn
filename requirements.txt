@@ -1,0 +1,14 @@
+streamlit>=1.40
+numpy
+faiss-cpu
+sentence-transformers
+groq
+requests
+python-dotenv
+faster-whisper   # optional: only for offline/local speech-to-text
+imageio-ffmpeg   # fallback FFmpeg binary for audio/video uploads
+pypdf            # syllabus PDF text extraction
+PyMuPDF          # render scanned syllabus PDF pages for OCR
+pytesseract      # local scanned-PDF OCR integration
+Pillow           # image handling for OCR
+# Optional continuous browser microphone capture: streamlit-webrtc>=0.79,<1.0
