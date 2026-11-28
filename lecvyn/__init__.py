@@ -1,0 +1,1 @@
+"""LECVYN - AI Lecture Assistant."""
